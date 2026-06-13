@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harvest & Hearth — From Our Farms to Your Fork</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <svg class="logo-icon" viewBox="0 0 40 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 4 C20 4 14 12 14 22 C14 28 17 33 20 36 C23 33 26 28 26 22 C26 12 20 4 20 4Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <path d="M20 20 L20 44" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M20 26 C16 24 12 26 10 30" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <path d="M20 32 C24 30 28 32 30 36" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <circle cx="14" cy="16" r="2" fill="currentColor"/>
+          <circle cx="26" cy="16" r="2" fill="currentColor"/>
+          <circle cx="11" cy="24" r="1.5" fill="currentColor"/>
+          <circle cx="29" cy="24" r="1.5" fill="currentColor"/>
+        </svg>
+        <span>Harvest &amp; Hearth</span>
+      </a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#farms">Farm Partners</a></li>
+        <li><a href="#chef">Our Chef</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#reservation" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== 1. HERO SECTION ========== -->
+  <section class="hero" id="home" aria-label="Hero">
+    <img src="images/hero.jpg" alt="Beautifully plated seasonal dish on a reclaimed wood table with soft natural light" class="hero-bg-img" />
+    <div class="hero-overlay"></div>
+
+    <!-- Animated wheat SVG -->
+    <svg class="hero-wheat hero-wheat--left" viewBox="0 0 80 320" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path class="draw-path" d="M40 300 C40 300 38 260 36 240 C34 220 30 210 28 195 C26 180 28 165 32 155 C36 145 38 135 38 120 C38 105 34 90 30 78 C26 66 24 55 26 44 C28 33 34 25 40 20" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path class="draw-path draw-delay-1" d="M36 240 C30 235 22 238 18 244" stroke="rgba(255,255,255,0.4)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <path class="draw-path draw-delay-2" d="M34 220 C28 212 20 214 16 222" stroke="rgba(255,255,255,0.4)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <path class="draw-path draw-delay-3" d="M32 200 C38 194 46 196 50 202" stroke="rgba(255,255,255,0.4)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <ellipse class="draw-path draw-delay-1" cx="16" cy="242" rx="5" ry="8" transform="rotate(-20 16 242)" stroke="rgba(255,255,255,0.4)" stroke-width="1" fill="none"/>
+      <ellipse class="draw-path draw-delay-2" cx="14" cy="220" rx="5" ry="8" transform="rotate(-15 14 220)" stroke="rgba(255,255,255,0.4)" stroke-width="1" fill="none"/>
+      <ellipse class="draw-path draw-delay-3" cx="52" cy="200" rx="5" ry="8" transform="rotate(20 52 200)" stroke="rgba(255,255,255,0.4)" stroke-width="1" fill="none"/>
+    </svg>
+    <svg class="hero-wheat hero-wheat--right" viewBox="0 0 80 320" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path class="draw-path" d="M40 300 C40 300 42 260 44 240 C46 220 50 210 52 195 C54 180 52 165 48 155 C44 145 42 135 42 120 C42 105 46 90 50 78 C54 66 56 55 54 44 C52 33 46 25 40 20" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path class="draw-path draw-delay-1" d="M44 240 C50 235 58 238 62 244" stroke="rgba(255,255,255,0.4)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <path class="draw-path draw-delay-2" d="M46 220 C52 212 60 214 64 222" stroke="rgba(255,255,255,0.4)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <path class="draw-path draw-delay-3" d="M48 200 C42 194 34 196 30 202" stroke="rgba(255,255,255,0.4)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <ellipse class="draw-path draw-delay-1" cx="64" cy="242" rx="5" ry="8" transform="rotate(20 64 242)" stroke="rgba(255,255,255,0.4)" stroke-width="1" fill="none"/>
+      <ellipse class="draw-path draw-delay-2" cx="66" cy="220" rx="5" ry="8" transform="rotate(15 66 220)" stroke="rgba(255,255,255,0.4)" stroke-width="1" fill="none"/>
+      <ellipse class="draw-path draw-delay-3" cx="28" cy="200" rx="5" ry="8" transform="rotate(-20 28 200)" stroke="rgba(255,255,255,0.4)" stroke-width="1" fill="none"/>
+    </svg>
+
+    <div class="hero-content">
+      <h1 class="hero-title">Harvest &amp; Hearth</h1>
+      <p class="hero-tagline">From Our Farms to Your Fork</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">View Today's Menu</a>
+        <a href="#reservation" class="btn btn-secondary-outline">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-arrow">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 2. PHILOSOPHY SECTION ========== -->
+  <section class="philosophy section-pad" id="philosophy" aria-label="Our Philosophy">
+    <div class="botanical-bg" aria-hidden="true">
+      <svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <path d="M50 550 C80 480 120 420 160 380 C200 340 240 330 270 310 C300 290 310 260 320 230" stroke="#6B8C42" stroke-width="1" opacity="0.12" fill="none"/>
+        <path d="M270 310 C280 295 300 288 315 295" stroke="#6B8C42" stroke-width="1" opacity="0.12" fill="none"/>
+        <path d="M290 330 C278 315 280 298 295 295" stroke="#6B8C42" stroke-width="1" opacity="0.12" fill="none"/>
+        <ellipse cx="318" cy="292" rx="12" ry="18" transform="rotate(-30 318 292)" stroke="#6B8C42" stroke-width="1" opacity="0.12" fill="none"/>
+        <ellipse cx="296" cy="292" rx="12" ry="18" transform="rotate(20 296 292)" stroke="#6B8C42" stroke-width="1" opacity="0.12" fill="none"/>
+        <path d="M750 50 C720 120 680 180 640 220 C600 260 560 270 530 290 C500 310 490 340 480 370" stroke="#C4913E" stroke-width="1" opacity="0.1" fill="none"/>
+        <path d="M480 370 C470 385 450 392 435 385" stroke="#C4913E" stroke-width="1" opacity="0.1" fill="none"/>
+        <ellipse cx="432" cy="382" rx="10" ry="16" transform="rotate(30 432 382)" stroke="#C4913E" stroke-width="1" opacity="0.1" fill="none"/>
+        <path d="M100 100 C130 130 150 170 145 200 C140 230 125 245 120 265" stroke="#6B8C42" stroke-width="0.8" opacity="0.08" fill="none"/>
+        <circle cx="120" cy="265" r="8" stroke="#6B8C42" stroke-width="0.8" opacity="0.08" fill="none"/>
+        <path d="M680 500 C650 470 630 430 635 400 C640 370 655 355 660 335" stroke="#C4913E" stroke-width="0.8" opacity="0.08" fill="none"/>
+        <circle cx="660" cy="335" r="8" stroke="#C4913E" stroke-width="0.8" opacity="0.08" fill="none"/>
+      </svg>
+    </div>
+    <div class="container container--narrow text-center">
+      <h2 class="section-heading">Rooted in the Land,<br>Served with Love</h2>
+      <div class="divider-leaf" aria-hidden="true">
+        <span class="divider-line"></span>
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2 C12 2 4 8 4 14 C4 18.4 7.6 22 12 22 C16.4 22 20 18.4 20 14 C20 8 12 2 12 2Z" fill="#6B8C42"/>
+          <path d="M12 22 L12 10" stroke="#FAF8F4" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span class="divider-line"></span>
+      </div>
+      <p class="philosophy-body">
+        Every dish at Harvest &amp; Hearth begins with a conversation — with the soil, the season, and the farmers who nurture our ingredients. We source <span data-count="90" data-suffix="%">90%</span> of our produce from farms within 30 miles, ensuring peak freshness and supporting our local food community. Our chefs craft each plate to honor the ingredient first, letting nature lead the way.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== 3. SEASONAL MENU PREVIEW ========== -->
+  <section class="menu-section section-pad" id="menu" aria-label="Seasonal Menu">
+    <div class="container">
+      <h2 class="section-heading text-center">What's Growing Now</h2>
+      <p class="section-subheading text-center">Spring 2026 Menu</p>
+
+      <!-- Tab Nav (desktop) -->
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button class="menu-tab active" role="tab" data-tab="starters" aria-selected="true" aria-controls="tab-starters">Starters</button>
+        <button class="menu-tab" role="tab" data-tab="mains" aria-selected="false" aria-controls="tab-mains">Mains</button>
+        <button class="menu-tab" role="tab" data-tab="desserts" aria-selected="false" aria-controls="tab-desserts">Desserts</button>
+      </div>
+
+      <!-- Mobile dropdown -->
+      <div class="menu-dropdown-wrap">
+        <select class="menu-dropdown" id="menuDropdown" aria-label="Select menu category">
+          <option value="starters">Starters</option>
+          <option value="mains">Mains</option>
+          <option value="desserts">Desserts</option>
+        </select>
+      </div>
+
+      <!-- Starters -->
+      <div class="menu-panel active" id="tab-starters" role="tabpanel" aria-labelledby="tab-starters">
+        <ul class="dish-list">
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Heirloom Tomato Gazpacho</span>
+              <span class="dish-desc">roasted garlic croutons, basil oil, microgreens</span>
+            </div>
+            <span class="dish-price">$14</span>
+          </li>
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Burrata &amp; Stone Fruit</span>
+              <span class="dish-desc">grilled peaches, arugula, aged balsamic, toasted hazelnuts</span>
+            </div>
+            <span class="dish-price">$18</span>
+          </li>
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Farm Egg Tartine</span>
+              <span class="dish-desc">sourdough, whipped ricotta, pickled shallots, herb salad</span>
+            </div>
+            <span class="dish-price">$16</span>
+          </li>
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Spring Pea Soup</span>
+              <span class="dish-desc">mint crème fraîche, pea shoots, lemon zest</span>
+            </div>
+            <span class="dish-price">$13</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Mains -->
+      <div class="menu-panel" id="tab-mains" role="tabpanel" aria-labelledby="tab-mains" hidden>
+        <ul class="dish-list">
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Pan-Seared Trout</span>
+              <span class="dish-desc">asparagus, fingerling potatoes, brown butter, capers</span>
+            </div>
+            <span class="dish-price">$32</span>
+          </li>
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Grass-Fed Ribeye</span>
+              <span class="dish-desc">roasted root vegetables, bone marrow jus, chimichurri</span>
+            </div>
+            <span class="dish-price">$42</span>
+          </li>
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Wild Mushroom Risotto</span>
+              <span class="dish-desc">porcini, chanterelle, truffle oil, aged parmesan</span>
+            </div>
+            <span class="dish-price">$28</span>
+          </li>
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Heritage Pork Chop</span>
+              <span class="dish-desc">braised greens, apple mostarda, sweet potato purée</span>
+            </div>
+            <span class="dish-price">$36</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-panel" id="tab-desserts" role="tabpanel" aria-labelledby="tab-desserts" hidden>
+        <ul class="dish-list">
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Lavender Crème Brûlée</span>
+              <span class="dish-desc">shortbread cookie, fresh berries</span>
+            </div>
+            <span class="dish-price">$14</span>
+          </li>
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Seasonal Fruit Galette</span>
+              <span class="dish-desc">vanilla bean ice cream, honey drizzle</span>
+            </div>
+            <span class="dish-price">$15</span>
+          </li>
+          <li class="dish-item">
+            <div class="dish-info">
+              <span class="dish-name">Dark Chocolate Torte</span>
+              <span class="dish-desc">raspberry coulis, whipped cream, edible flowers</span>
+            </div>
+            <span class="dish-price">$16</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="menu-footer text-center">
+        <a href="#" class="view-full-menu">View Full Menu
+          <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 4. FARM PARTNERS ========== -->
+  <section class="farms-section section-pad" id="farms" aria-label="Farm Partners">
+    <div class="container">
+      <h2 class="section-heading text-center">Our Farm Family</h2>
+      <p class="section-subheading text-center">We're proud to work with these local growers and producers</p>
+      <div class="farm-cards">
+
+        <article class="farm-card">
+          <div class="farm-card-image">
+            <img src="images/farm1.jpg" alt="Farm rows at sunrise — Sunnyside Organic Farm" loading="lazy" />
+          </div>
+          <div class="farm-card-body">
+            <div class="farm-card-header">
+              <h3 class="farm-name">Sunnyside Organic Farm</h3>
+              <span class="farm-badge">8 miles away</span>
+            </div>
+            <ul class="farm-products">
+              <li>Heirloom tomatoes</li>
+              <li>Leafy greens</li>
+              <li>Seasonal herbs</li>
+            </ul>
+            <a href="#" class="farm-link">Learn More
+              <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="farm-card">
+          <div class="farm-card-image">
+            <img src="images/farm2.jpg" alt="Grazing cows — Blue Ridge Creamery" loading="lazy" />
+          </div>
+          <div class="farm-card-body">
+            <div class="farm-card-header">
+              <h3 class="farm-name">Blue Ridge Creamery</h3>
+              <span class="farm-badge">22 miles away</span>
+            </div>
+            <ul class="farm-products">
+              <li>Artisan cheeses</li>
+              <li>Fresh butter</li>
+              <li>Crème fraîche</li>
+            </ul>
+            <a href="#" class="farm-link">Learn More
+              <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="farm-card">
+          <div class="farm-card-image">
+            <img src="images/farm3.jpg" alt="Open pasture — Willow Creek Ranch" loading="lazy" />
+          </div>
+          <div class="farm-card-body">
+            <div class="farm-card-header">
+              <h3 class="farm-name">Willow Creek Ranch</h3>
+              <span class="farm-badge">15 miles away</span>
+            </div>
+            <ul class="farm-products">
+              <li>Grass-fed beef</li>
+              <li>Heritage pork</li>
+              <li>Free-range eggs</li>
+            </ul>
+            <a href="#" class="farm-link">Learn More
+              <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 5. CHEF'S STORY ========== -->
+  <section class="chef-section section-pad" id="chef" aria-label="Chef's Story">
+    <div class="container">
+      <div class="chef-grid">
+        <div class="chef-photo-col">
+          <div class="chef-photo-frame">
+            <img src="images/chef.jpg" alt="Portrait of Chef Elara Voss in the kitchen with natural light" class="chef-photo-img" loading="lazy" />
+          </div>
+        </div>
+        <div class="chef-text-col">
+          <span class="section-eyebrow">Meet Our Chef</span>
+          <h2 class="section-heading">Chef Elara Voss</h2>
+          <p class="chef-bio">
+            With 15 years of experience in kitchens from Lyon to Portland, Chef Elara brings a deep respect for seasonal cooking and traditional techniques. She joined Harvest &amp; Hearth in 2022 with a mission: let the ingredients speak for themselves. Her menus change weekly based on what arrives from the farms — no two visits are ever quite the same.
+          </p>
+          <blockquote class="chef-quote">
+            <svg class="quote-mark" viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M0 32 C0 18 6 8 18 0 L22 4 C14 10 10 18 12 24 L18 24 L18 32 Z" fill="#C4913E" opacity="0.3"/>
+              <path d="M22 32 C22 18 28 8 40 0 L44 4 C36 10 32 18 34 24 L40 24 L40 32 Z" fill="#C4913E" opacity="0.3"/>
+            </svg>
+            <p>"I don't write menus. The farms write them for me."</p>
+          </blockquote>
+          <div class="chef-badges">
+            <span class="chef-badge">
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L10 14.4l-4.8 2.5.9-5.4L2.2 7.7l5.4-.8z" stroke="#C4913E" stroke-width="1.3" fill="none"/>
+              </svg>
+              James Beard Semifinalist 2025
+            </span>
+            <span class="chef-badge">
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="10" cy="10" r="7" stroke="#6B8C42" stroke-width="1.3"/>
+                <path d="M10 6v4l2.5 2.5" stroke="#6B8C42" stroke-width="1.3" stroke-linecap="round"/>
+              </svg>
+              Farm-to-Table Chef of the Year
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 6. PHOTO GALLERY ========== -->
+  <section class="gallery-section section-pad" id="gallery" aria-label="Photo Gallery">
+    <div class="container">
+      <h2 class="section-heading text-center">A Taste of Our World</h2>
+      <div class="masonry-grid">
+
+        <div class="gallery-item" data-index="0" tabindex="0" role="button" aria-label="View: Plated dish with edible flowers">
+          <img src="images/gallery1.jpg" alt="Plated dish with edible flowers" class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--tall" data-index="1" tabindex="0" role="button" aria-label="View: Rustic dining room interior with candlelight">
+          <img src="images/gallery2.jpg" alt="Rustic dining room with candlelight" class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-index="2" tabindex="0" role="button" aria-label="View: Chef's hands plating a dish">
+          <img src="images/gallery3.jpg" alt="Chef's hands plating a dish" class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide" data-index="3" tabindex="0" role="button" aria-label="View: Outdoor patio with string lights at dusk">
+          <img src="images/gallery4.jpg" alt="Outdoor patio with string lights at dusk" class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-index="4" tabindex="0" role="button" aria-label="View: Fresh produce basket from farm delivery">
+          <img src="images/gallery5.jpg" alt="Fresh produce basket from a farm delivery" class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-index="5" tabindex="0" role="button" aria-label="View: Wine being poured at a table setting">
+          <img src="images/gallery6.jpg" alt="Wine being poured at a table setting" class="gallery-img" loading="lazy" />
+          <div class="gallery-overlay" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox" hidden>
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <button class="lightbox-nav lightbox-nav--prev" id="lightboxPrev" aria-label="Previous image">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="" class="lightbox-img" />
+      </div>
+      <button class="lightbox-nav lightbox-nav--next" id="lightboxNext" aria-label="Next image">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ========== 7. EVENTS & PRIVATE DINING ========== -->
+  <section class="events-section section-pad" id="events" aria-label="Events and Private Dining">
+    <div class="events-grid">
+
+      <div class="events-half events-half--farm">
+        <div class="events-content">
+          <span class="section-eyebrow">Monthly Experiences</span>
+          <h2 class="section-heading">Farm Dinners</h2>
+          <p class="events-desc">Join us for monthly farm dinners at our partner farms. A 5-course meal served under the stars, featuring ingredients harvested that afternoon.</p>
+          <div class="events-detail-card">
+            <div class="events-detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M16 2v4M8 2v4M3 10h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <p class="events-next">Next Event: <strong>April 18, 2026</strong></p>
+              <p class="events-name">Spring Harvest Dinner at Sunnyside Farm</p>
+              <p class="events-price">$125 per person · Wine pairing included</p>
+            </div>
+          </div>
+          <a href="#reservation" class="btn btn-primary">Reserve Your Spot</a>
+        </div>
+      </div>
+
+      <div class="events-half events-half--private">
+        <div class="events-content">
+          <span class="section-eyebrow">Celebrate With Us</span>
+          <h2 class="section-heading">Private Dining</h2>
+          <p class="events-desc">Host your next celebration in our private dining room, seating up to 24 guests.</p>
+          <ul class="events-features">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 10l4 4 8-8" stroke="#6B8C42" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Custom menus crafted by Chef Elara
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 10l4 4 8-8" stroke="#6B8C42" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Available Tuesday–Sunday evenings
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 10l4 4 8-8" stroke="#6B8C42" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Seats up to 24 guests
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-secondary-outline-dark">Inquire Now</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== 8. TESTIMONIALS ========== -->
+  <section class="testimonials-section section-pad" id="testimonials" aria-label="Guest Testimonials">
+    <div class="container">
+      <h2 class="section-heading text-center">What Our Guests Say</h2>
+      <div class="testimonials-carousel-wrap">
+        <div class="testimonials-carousel" id="testimonialsCarousel" aria-live="polite">
+
+          <div class="testimonial-slide active" role="group" aria-roledescription="slide" aria-label="Testimonial 1 of 3">
+            <div class="quote-decoration" aria-hidden="true">"</div>
+            <blockquote class="testimonial-quote">The best meal I've had in years. You can taste the care in every bite.</blockquote>
+            <div class="testimonial-attribution">
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <cite class="testimonial-author">Sarah M.</cite>
+              <span class="testimonial-source">Google Reviews</span>
+            </div>
+          </div>
+
+          <div class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="Testimonial 2 of 3" hidden>
+            <div class="quote-decoration" aria-hidden="true">"</div>
+            <blockquote class="testimonial-quote">We drove two hours for the farm dinner and it was worth every mile. Extraordinary.</blockquote>
+            <div class="testimonial-attribution">
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <cite class="testimonial-author">James &amp; Lina T.</cite>
+              <span class="testimonial-source">Yelp</span>
+            </div>
+          </div>
+
+          <div class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="Testimonial 3 of 3" hidden>
+            <div class="quote-decoration" aria-hidden="true">"</div>
+            <blockquote class="testimonial-quote">The mushroom risotto changed my life. I'm not exaggerating.</blockquote>
+            <div class="testimonial-attribution">
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <cite class="testimonial-author">Devon R.</cite>
+              <span class="testimonial-source">OpenTable</span>
+            </div>
+          </div>
+
+        </div>
+        <div class="testimonial-dots" role="tablist" aria-label="Testimonial navigation">
+          <button class="dot active" role="tab" data-slide="0" aria-selected="true" aria-label="Go to testimonial 1"></button>
+          <button class="dot" role="tab" data-slide="1" aria-selected="false" aria-label="Go to testimonial 2"></button>
+          <button class="dot" role="tab" data-slide="2" aria-selected="false" aria-label="Go to testimonial 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 9. RESERVATION SECTION ========== -->
+  <section class="reservation-section section-pad" id="reservation" aria-label="Make a Reservation">
+    <div class="container container--narrow">
+      <h2 class="section-heading text-center">Reserve Your Table</h2>
+      <p class="section-subheading text-center">We look forward to welcoming you</p>
+      <form class="reservation-form" id="reservationForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="resDate">Date</label>
+            <input type="date" id="resDate" name="date" required aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label for="resTime">Time</label>
+            <select id="resTime" name="time" required aria-required="true">
+              <option value="" disabled selected>Select a time</option>
+              <option>5:00 PM</option>
+              <option>5:30 PM</option>
+              <option>6:00 PM</option>
+              <option>6:30 PM</option>
+              <option>7:00 PM</option>
+              <option>7:30 PM</option>
+              <option>8:00 PM</option>
+              <option>8:30 PM</option>
+              <option>9:00 PM</option>
+              <option>9:30 PM</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="resParty">Party Size</label>
+            <select id="resParty" name="party_size" required aria-required="true">
+              <option value="" disabled selected>Guests</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+              <option>9</option><option>10</option><option>11</option><option>12</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="resName">Name</label>
+            <input type="text" id="resName" name="name" placeholder="Your full name" required aria-required="true" autocomplete="name"/>
+          </div>
+          <div class="form-group">
+            <label for="resEmail">Email</label>
+            <input type="email" id="resEmail" name="email" placeholder="your@email.com" required aria-required="true" autocomplete="email"/>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="resPhone">Phone</label>
+            <input type="tel" id="resPhone" name="phone" placeholder="(555) 000-0000" autocomplete="tel"/>
+          </div>
+          <div class="form-group form-group--wide">
+            <label for="resRequests">Special Requests <span class="optional">(optional)</span></label>
+            <textarea id="resRequests" name="special_requests" rows="3" placeholder="Dietary restrictions, celebrations, seating preferences…"></textarea>
+          </div>
+        </div>
+        <div class="form-submit text-center">
+          <button type="submit" class="btn btn-primary btn-large">Book Now</button>
+          <p class="form-note">For parties larger than 12, please <a href="tel:+15554827700">contact us directly</a>.</p>
+          <p class="form-phone">Or call us at <a href="tel:+15554827700">(555) 482-7700</a></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== 10. LOCATION & HOURS ========== -->
+  <section class="location-section section-pad" id="contact" aria-label="Location and Hours">
+    <div class="container">
+      <div class="location-grid">
+        <div class="location-map-col">
+          <div class="map-container" role="img" aria-label="Map showing Harvest and Hearth restaurant at 412 Elm Street, Ashford Valley">
+            <svg class="map-svg" viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+
+              <!-- Map background / land -->
+              <rect width="800" height="440" fill="#EDE8DF"/>
+
+              <!-- Park / green areas -->
+              <rect x="480" y="0" width="200" height="160" rx="0" fill="#C8D9B0" opacity="0.7"/>
+              <rect x="0" y="280" width="160" height="160" rx="0" fill="#C8D9B0" opacity="0.6"/>
+              <rect x="580" y="300" width="220" height="140" rx="0" fill="#C8D9B0" opacity="0.55"/>
+              <text x="560" y="75" font-family="sans-serif" font-size="11" fill="#7A9A5A" font-weight="600" text-anchor="middle" opacity="0.8">Ashford Valley Park</text>
+
+              <!-- Water feature -->
+              <path d="M0 190 Q80 175 160 190 Q240 205 320 190 Q400 175 480 185" stroke="#A8C4D4" stroke-width="18" fill="none" opacity="0.6" stroke-linecap="round"/>
+              <text x="240" y="195" font-family="sans-serif" font-size="9" fill="#5A8AA4" font-weight="400" text-anchor="middle" opacity="0.85">Mill Creek</text>
+
+              <!-- === MAJOR ROADS === -->
+              <!-- Main Street (horizontal major) -->
+              <rect x="0" y="230" width="800" height="22" fill="#FDFAF6"/>
+              <rect x="0" y="238" width="800" height="6" fill="#E8E2D9" opacity="0.5"/>
+              <text x="680" y="245" font-family="sans-serif" font-size="10" fill="#8A7E72" font-weight="700" text-anchor="middle" opacity="0.9">MAIN STREET</text>
+
+              <!-- Oak Avenue (vertical major) -->
+              <rect x="370" y="0" width="22" height="440" fill="#FDFAF6"/>
+              <rect x="378" y="0" width="6" height="440" fill="#E8E2D9" opacity="0.5"/>
+              <text x="381" y="390" font-family="sans-serif" font-size="10" fill="#8A7E72" font-weight="700" text-anchor="middle" transform="rotate(-90 381 390)" opacity="0.9">OAK AVENUE</text>
+
+              <!-- ELM STREET (horizontal — our street, highlighted) -->
+              <rect x="0" y="310" width="800" height="20" fill="#FAF6EE"/>
+              <rect x="0" y="317" width="800" height="5" fill="#D4C8B0" opacity="0.6"/>
+              <text x="130" y="325" font-family="sans-serif" font-size="10" fill="#8A7E72" font-weight="700" text-anchor="middle" opacity="0.9">ELM STREET</text>
+
+              <!-- Maple Drive (vertical secondary) -->
+              <rect x="220" y="0" width="14" height="440" fill="#F5F0E8"/>
+              <!-- Cedar Lane (vertical secondary) -->
+              <rect x="560" y="0" width="14" height="440" fill="#F5F0E8"/>
+              <!-- Pine Road (horizontal secondary) -->
+              <rect x="0" y="130" width="800" height="14" fill="#F5F0E8"/>
+              <!-- Valley Road (horizontal secondary) -->
+              <rect x="0" y="390" width="800" height="14" fill="#F5F0E8"/>
+
+              <!-- Minor cross streets -->
+              <rect x="100" y="0" width="8" height="440" fill="#F0EBE2" opacity="0.7"/>
+              <rect x="460" y="0" width="8" height="440" fill="#F0EBE2" opacity="0.7"/>
+              <rect x="640" y="0" width="8" height="440" fill="#F0EBE2" opacity="0.7"/>
+              <rect x="0" y="60" width="800" height="8" fill="#F0EBE2" opacity="0.7"/>
+              <rect x="0" y="360" width="800" height="8" fill="#F0EBE2" opacity="0.7"/>
+
+              <!-- Road labels (secondary) -->
+              <text x="227" y="420" font-family="sans-serif" font-size="9" fill="#9A8E82" text-anchor="middle" transform="rotate(-90 227 420)" opacity="0.8">MAPLE DR</text>
+              <text x="567" y="420" font-family="sans-serif" font-size="9" fill="#9A8E82" text-anchor="middle" transform="rotate(-90 567 420)" opacity="0.8">CEDAR LN</text>
+              <text x="700" y="126" font-family="sans-serif" font-size="9" fill="#9A8E82" text-anchor="middle" opacity="0.8">PINE ROAD</text>
+
+              <!-- === CITY BLOCKS / BUILDINGS === -->
+              <!-- Block row above Elm -->
+              <rect x="15" y="248" width="95" height="57" rx="3" fill="#DDD7CC" opacity="0.8"/>
+              <rect x="120" y="248" width="92" height="57" rx="3" fill="#E0DAD0" opacity="0.7"/>
+              <rect x="236" y="248" width="126" height="57" rx="3" fill="#D8D2C8" opacity="0.75"/>
+              <rect x="392" y="248" width="60" height="57" rx="3" fill="#DEDAD0" opacity="0.7"/>
+              <rect x="462" y="248" width="88" height="57" rx="3" fill="#D5CFC5" opacity="0.75"/>
+              <rect x="578" y="248" width="100" height="57" rx="3" fill="#DDD7CC" opacity="0.7"/>
+              <rect x="688" y="248" width="98" height="57" rx="3" fill="#E2DCD2" opacity="0.7"/>
+
+              <!-- Block row below Elm (our block) -->
+              <rect x="15" y="336" width="95" height="48" rx="3" fill="#DDD7CC" opacity="0.75"/>
+              <rect x="120" y="336" width="92" height="48" rx="3" fill="#E0DAD0" opacity="0.7"/>
+              <rect x="236" y="336" width="126" height="48" rx="3" fill="#D8D2C8" opacity="0.75"/>
+              <rect x="392" y="336" width="60" height="48" rx="3" fill="#DEDAD0" opacity="0.7"/>
+              <rect x="462" y="336" width="88" height="48" rx="3" fill="#D5CFC5" opacity="0.75"/>
+              <rect x="578" y="336" width="100" height="48" rx="3" fill="#DDD7CC" opacity="0.7"/>
+
+              <!-- Blocks above Pine Road -->
+              <rect x="15" y="20" width="95" height="100" rx="3" fill="#DDD7CC" opacity="0.6"/>
+              <rect x="236" y="20" width="126" height="100" rx="3" fill="#D8D2C8" opacity="0.6"/>
+              <rect x="392" y="20" width="168" height="100" rx="3" fill="#E0DAD0" opacity="0.55"/>
+              <rect x="578" y="20" width="100" height="100" rx="3" fill="#D5CFC5" opacity="0.55"/>
+
+              <!-- Blocks between Pine and Main -->
+              <rect x="15" y="152" width="95" height="70" rx="3" fill="#D8D2C8" opacity="0.7"/>
+              <rect x="236" y="152" width="126" height="70" rx="3" fill="#DDD7CC" opacity="0.65"/>
+              <rect x="392" y="152" width="168" height="70" rx="3" fill="#E2DCD2" opacity="0.65"/>
+              <rect x="578" y="152" width="210" height="70" rx="3" fill="#D5CFC5" opacity="0.6"/>
+
+              <!-- === RESTAURANT HIGHLIGHT === -->
+              <!-- Glow / pulse ring -->
+              <circle cx="412" cy="320" r="34" fill="#C4913E" opacity="0.12"/>
+              <circle cx="412" cy="320" r="24" fill="#C4913E" opacity="0.18"/>
+
+              <!-- Restaurant building footprint -->
+              <rect x="394" y="336" width="44" height="28" rx="4" fill="#C4913E" opacity="0.95"/>
+              <rect x="397" y="339" width="38" height="22" rx="2" fill="#D4A44E" opacity="0.5"/>
+
+              <!-- Map Pin -->
+              <g transform="translate(412,292)">
+                <!-- shadow -->
+                <ellipse cx="0" cy="36" rx="10" ry="4" fill="rgba(0,0,0,0.15)"/>
+                <!-- pin body -->
+                <path d="M0 -2 C-14 -2 -14 -20 0 -28 C14 -20 14 -2 0 -2Z" fill="#C4913E"/>
+                <path d="M0 -2 C-14 -2 -14 -20 0 -28 C14 -20 14 -2 0 -2Z" fill="url(#pinGradient)"/>
+                <!-- pin stem -->
+                <path d="M0 -2 L0 34" stroke="#9A6A28" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- pin circle -->
+                <circle cx="0" cy="-16" r="6" fill="white" opacity="0.95"/>
+                <!-- H letter -->
+                <text x="0" y="-12" font-family="serif" font-size="9" font-weight="700" fill="#C4913E" text-anchor="middle">H</text>
+              </g>
+
+              <!-- Gradient def for pin -->
+              <defs>
+                <radialGradient id="pinGradient" cx="35%" cy="30%">
+                  <stop offset="0%" stop-color="#E8A84E"/>
+                  <stop offset="100%" stop-color="#A46A28"/>
+                </radialGradient>
+              </defs>
+
+              <!-- Label bubble -->
+              <rect x="330" y="255" width="164" height="30" rx="6" fill="white" filter="url(#shadow)"/>
+              <defs>
+                <filter id="shadow" x="-20%" y="-40%" width="140%" height="200%">
+                  <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(44,36,24,0.18)"/>
+                </filter>
+              </defs>
+              <!-- small triangle pointer -->
+              <polygon points="412,287 405,285 419,285" fill="white"/>
+              <text x="412" y="268" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#2C2418" text-anchor="middle">Harvest &amp; Hearth</text>
+              <text x="412" y="280" font-family="sans-serif" font-size="9" fill="#7A6E61" text-anchor="middle">412 Elm Street</text>
+
+              <!-- Compass rose -->
+              <g transform="translate(750,50)">
+                <circle cx="0" cy="0" r="18" fill="white" opacity="0.85"/>
+                <circle cx="0" cy="0" r="18" stroke="#E8E2D9" stroke-width="1" fill="none"/>
+                <text x="0" y="-6" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4913E" text-anchor="middle">N</text>
+                <path d="M0 -15 L3 -6 L0 -8 L-3 -6Z" fill="#C4913E"/>
+                <path d="M0 15 L3 6 L0 8 L-3 6Z" fill="#9A8E82" opacity="0.5"/>
+                <text x="0" y="18" font-family="sans-serif" font-size="7" fill="#9A8E82" text-anchor="middle">S</text>
+                <text x="-18" y="4" font-family="sans-serif" font-size="7" fill="#9A8E82" text-anchor="middle">W</text>
+                <text x="18" y="4" font-family="sans-serif" font-size="7" fill="#9A8E82" text-anchor="middle">E</text>
+              </g>
+
+              <!-- Scale bar -->
+              <g transform="translate(30,420)">
+                <rect x="0" y="0" width="60" height="5" rx="1" fill="#9A8E82" opacity="0.6"/>
+                <rect x="0" y="0" width="30" height="5" rx="1" fill="#6A5E52" opacity="0.7"/>
+                <text x="0" y="-3" font-family="sans-serif" font-size="8" fill="#7A6E61">0</text>
+                <text x="30" y="-3" font-family="sans-serif" font-size="8" fill="#7A6E61" text-anchor="middle">0.1mi</text>
+                <text x="62" y="-3" font-family="sans-serif" font-size="8" fill="#7A6E61">0.2mi</text>
+              </g>
+
+              <!-- OSM attribution -->
+              <rect x="0" y="428" width="800" height="12" fill="rgba(255,255,255,0.6)"/>
+              <text x="6" y="437" font-family="sans-serif" font-size="8" fill="#9A8E82">© OpenStreetMap contributors — illustrative map</text>
+            </svg>
+
+            <!-- Clickable "Open in Maps" link -->
+            <a href="https://www.google.com/maps/search/412+Elm+Street+Ashford+Valley+OR" target="_blank" rel="noopener noreferrer" class="map-open-link" aria-label="Open location in Google Maps">
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M13 3h4v4M10 10l7-7M8 4H4a1 1 0 00-1 1v11a1 1 0 001 1h11a1 1 0 001-1v-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+        <div class="location-info-col">
+          <span class="section-eyebrow">Find Us</span>
+          <h2 class="section-heading">Visit Us</h2>
+          <address class="location-address">
+            <p>412 Elm Street<br>Ashford Valley, OR 97520</p>
+          </address>
+          <div class="hours-block">
+            <h3 class="hours-title">Hours</h3>
+            <ul class="hours-list">
+              <li><span class="hours-day">Tuesday – Thursday</span><span class="hours-time">5:00 PM – 9:30 PM</span></li>
+              <li><span class="hours-day">Friday – Saturday</span><span class="hours-time">5:00 PM – 10:30 PM</span></li>
+              <li><span class="hours-day">Sunday Brunch</span><span class="hours-time">10:00 AM – 2:00 PM</span></li>
+              <li class="closed"><span class="hours-day">Monday</span><span class="hours-time">Closed</span></li>
+            </ul>
+          </div>
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 4h12a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z" stroke="#6B8C42" stroke-width="1.3"/>
+                <path d="M2 6l8 5 8-5" stroke="#6B8C42" stroke-width="1.3" stroke-linecap="round"/>
+              </svg>
+              <a href="mailto:hello@harvestandhearth.com">hello@harvestandhearth.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M3 5a2 2 0 012-2h2.28a1 1 0 01.95.69l1.07 3.2a1 1 0 01-.23 1.02l-1.3 1.3a11 11 0 005.66 5.66l1.3-1.3a1 1 0 011.02-.23l3.2 1.07a1 1 0 01.69.95V15a2 2 0 01-2 2A14 14 0 013 5z" stroke="#6B8C42" stroke-width="1.3"/>
+              </svg>
+              <a href="tel:+15554827700">(555) 482-7700</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M10 2C7.24 2 5 4.24 5 7c0 3.75 5 9 5 9s5-5.25 5-9c0-2.76-2.24-5-5-5z" stroke="#6B8C42" stroke-width="1.3"/>
+                <circle cx="10" cy="7" r="1.5" stroke="#6B8C42" stroke-width="1.3"/>
+              </svg>
+              Free lot behind the building, street parking available
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 11. NEWSLETTER SIGNUP ========== -->
+  <section class="newsletter-section" id="newsletter" aria-label="Newsletter Signup">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-text">
+          <h2 class="newsletter-heading">Stay in Season</h2>
+          <p class="newsletter-sub">Get weekly menu updates, farm dinner invitations, and seasonal recipes from Chef Elara.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <div class="newsletter-input-wrap">
+            <label for="nlEmail" class="sr-only">Your email address</label>
+            <input type="email" id="nlEmail" name="email" placeholder="your@email.com" required aria-required="true" autocomplete="email"/>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </div>
+          <p class="newsletter-note">We respect your inbox — one email per week, unsubscribe anytime.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 12. FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo">
+            <svg class="logo-icon" viewBox="0 0 40 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20 4 C20 4 14 12 14 22 C14 28 17 33 20 36 C23 33 26 28 26 22 C26 12 20 4 20 4Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M20 20 L20 44" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 26 C16 24 12 26 10 30" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M20 32 C24 30 28 32 30 36" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <circle cx="14" cy="16" r="2" fill="currentColor"/>
+              <circle cx="26" cy="16" r="2" fill="currentColor"/>
+              <circle cx="11" cy="24" r="1.5" fill="currentColor"/>
+              <circle cx="29" cy="24" r="1.5" fill="currentColor"/>
+            </svg>
+            <span>Harvest &amp; Hearth</span>
+          </a>
+          <p class="footer-tagline">Proudly serving Ashford Valley since 2018.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservation">Reservations</a></li>
+            <li><a href="#events">Private Dining</a></li>
+            <li><a href="#farms">Farm Partners</a></li>
+            <li><a href="#chef">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-social">
+          <h3 class="footer-social-title">Follow Along</h3>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Follow us on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Follow us on Facebook">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Find us on Yelp">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M9 8.5c0-.83.67-1.5 1.5-1.5S12 7.67 12 8.5v6c0 .83-.67 1.5-1.5 1.5S9 15.33 9 14.5v-6z" stroke="currentColor" stroke-width="1.2"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Harvest &amp; Hearth. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky reserve button -->
+  <div class="mobile-sticky-cta" id="mobileCta" aria-label="Mobile sticky reservation button">
+    <a href="#reservation" class="btn btn-primary btn-sticky">Reserve a Table</a>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
